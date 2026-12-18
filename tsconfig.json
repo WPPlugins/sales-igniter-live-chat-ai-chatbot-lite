@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2019",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "jsxImportSource": "preact",
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "baseUrl": ".",
+    "paths": { "@wordpress/i18n": ["assets/src/widget/i18n.ts"] }
+  },
+  "include": ["assets/src/widget/**/*.ts", "assets/src/widget/**/*.tsx", "assets/src/widget/**/*.d.ts"]
+}

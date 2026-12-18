@@ -1,0 +1,11 @@
+{
+  "tabs": {
+    "ai": "https://salesigniterchat.com/docs/ai-agent/",
+    "knowledge": "https://salesigniterchat.com/docs/ai-agent/",
+    "routing": "https://salesigniterchat.com/docs/routing-office-hours-ratings/",
+    "operators": "https://salesigniterchat.com/docs/routing-office-hours-ratings/",
+    "widget": "https://salesigniterchat.com/docs/chat-widget/",
+    "notifications": "https://salesigniterchat.com/docs/notifications-push/",
+    "privacy": "https://salesigniterchat.com/docs/privacy-consent-gdpr/"
+  }
+}

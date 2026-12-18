@@ -1,0 +1,23 @@
+{
+    "name": "salesigniter/sales-igniter-live-chat-ai-chatbot-lite",
+    "description": "Sales Igniter Live Chat & AI Chatbot Lite: live chat with an AI chatbot on your own key.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6",
+        "wp-phpunit/wp-phpunit": "^6.8",
+        "yoast/phpunit-polyfills": "^2.0"
+    },
+    "config": {
+        "platform": {
+            "php": "8.1.0"
+        },
+        "sort-packages": true,
+        "allow-plugins": false
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

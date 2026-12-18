@@ -1,0 +1,17 @@
+{
+  "name": "sales-igniter-live-chat-ai-chatbot-lite",
+  "private": true,
+  "description": "Build for Sales Igniter Live Chat & AI Chatbot Lite: the admin app (React from WordPress) and the visitor widget (Preact).",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "node assets/src/build.mjs",
+    "watch": "node assets/src/build.mjs --watch",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@fontsource-variable/montserrat": "^5.2.0",
+    "esbuild": "^0.25.0",
+    "preact": "^10.26.0",
+    "typescript": "^5.8.0"
+  }
+}
